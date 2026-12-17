@@ -60,11 +60,7 @@ jobs:
           desktop=$(find data/ -name "*.desktop" 2>/dev/null | head -1)
           [ -n "$desktop" ] && cp "$desktop" $PKG/usr/share/applications/
 
-          icon=$(find data/icons/ -name "*.svg" 2>/dev/null | head -1)
-          if [ -n "$icon" ]; then
-            mkdir -p $PKG/usr/share/icons/hicolor/scalable/apps
-            cp "$icon" $PKG/usr/share/icons/hicolor/scalable/apps/
-          fi
+          DESTDIR="$PKG" PREFIX=/usr sh scripts/install-desktop-assets.sh
 
           printf '#!/usr/bin/env python3\nfrom langpack_inspector.main import main\nmain()\n' > $PKG/usr/bin/langpack-inspector
           chmod +x $PKG/usr/bin/langpack-inspector

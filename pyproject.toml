@@ -38,3 +38,7 @@ langpack-inspector = "langpack_inspector.main:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/langpack-inspector.svg", "data/icons/se.danielnylander.langpack-inspector.svg"]
+"share/applications" = ["data/se.danielnylander.langpack-inspector.desktop"]
