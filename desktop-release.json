@@ -1,0 +1,12 @@
+{
+  "name": "langpack-inspector",
+  "version": "0.2.10",
+  "module": "langpack_inspector",
+  "python_path": "src",
+  "entry": "langpack_inspector.main:main",
+  "icon": "se.danielnylander.langpack-inspector",
+  "description": "GTK4/Adwaita app to inspect Ubuntu language packs and find missing translations",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject",
+  "license": "GPL-3.0-or-later"
+}
